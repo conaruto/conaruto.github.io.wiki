@@ -1,6 +1,6 @@
 # Conception de scénario
 
-Dans la suite de ce document, nous utiliserons l'achronyme COFvN pour Chroniques Oubliées Fantasy, version Naruto.
+Dans la suite de ce document, nous utiliserons l'acronyme COFvN pour Chroniques Oubliées Fantasy, version Naruto.
 
 ## Ressources
 
