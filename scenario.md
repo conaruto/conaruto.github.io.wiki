@@ -77,10 +77,10 @@ Exemple [Zabuza Momochi](https://naruto.fandom.com/fr/wiki/Zabuza_Momochi):
         1. Épéiste de la Brume de Kiri : Cette capacité permet au ninja de pouvoir dégainer et ranger son 
         arme avec une action gratuite.
 
-        2. Clonage aqueux (L) : Technique permettant de créer un clone d'eau qui ne peut être contrôlé qu'à une 
-        distance courte. Le clone possède les mêmes caractéristiques que l'utilisateur mais seulement 
-        la moitié des DMs. Il disparaît s'il est touché ou au bout de [1d4 + Mod SAG] tours. Il ne peut avoir
-        plus d'un clone actif en combat. 
+        2. Clonage aqueux (L) : Technique permettant de créer un clone d'eau qui ne peut être contrôlé qu'à 
+        une distance courte. Le clone possède les mêmes caractéristiques que l'utilisateur mais 
+        seulement la moitié des DMs. Il disparaît s'il est touché ou au bout de [1d4 + Mod SAG] 
+        tours. Il ne peut avoir plus d'un clone actif en combat. 
     
         3. Camouflage dans la brume (L): L'utilisateur de cette technique créé une brume épaisse qui le rend
         invisible. Il réapparait le tour suivant, en donnant droit à un bonus
