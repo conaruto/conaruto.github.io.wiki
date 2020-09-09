@@ -2,11 +2,11 @@
 
 ## Textes
 
-Un certain nombre de texte s'appuye ou s'inspire très fortement ou même reprend en partie ou complètement les oeuvres suivantes :
+Un certain nombre de textes s'appuie ou s'inspire très fortement ou même reprend en partie ou complètement les oeuvres suivantes :
 
 * **Chroniques Oubliées™ Fantasy – Hors-série Casus Belli #1** (Copyright 2009. Black Book Éditions. Auteurs : Laurent Bernasconi, Raphaël Bombayl, David Burckle, Damien Coltice et Didier Guiserix)
 * **Naruto et Naruto shippuden** qui sont l'oeuvre de [Masashi Kishimoto](https://fr.wikipedia.org/wiki/Masashi_Kishimoto), et édité en france par la société [Kana](https://www.kana.fr)
-* Des articles du site de fan [Naruto Wiki](https://naruto.fandom.com/fr)
+* Des articles du site de fan [Naruto Wiki](https://naruto.fandom.com/fr) ou de l'encyclopédie [wikipédia](ttps://fr.wikipedia.org)
 
 ## Images et fontes
 

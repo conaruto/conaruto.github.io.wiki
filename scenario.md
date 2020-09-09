@@ -6,7 +6,7 @@ Dans la suite de ce document, nous utiliserons l'achronyme COFvN pour Chroniques
 
 ## Wikipedia
 
-Wikipédia propose, sur la page dédiée à [Naruto](https://fr.wikipedia.org/wiki/Naruto), des résumés assez complet des différents mangas de Naruto ainsi que des animes Naruto et Naruto Shippuden.
+Wikipédia propose, sur la page dédiée à [Naruto](https://fr.wikipedia.org/wiki/Naruto), des résumés assez complets des différents mangas de Naruto ainsi que des animes Naruto et Naruto Shippuden.
 
 Résumé des chapitres des mangas :
 * https://fr.wikipedia.org/wiki/Liste_des_chapitres_de_Naruto_(1re_partie)
@@ -29,16 +29,68 @@ Il existe plusieurs applications pour faire des illustrations de personnages ou 
 
 ### Scénario et campagne
 
-Idéalement, on aimerait faire une campagne resemblant au scénario principal et qui commence par la formation d'une équipe.
+Voici quelques idées de scénario typique tirés d'épisodes de Naruto (Aide : [Rang des missions](https://naruto.fandom.com/fr/wiki/Classification_Ninja) dans Naruto)
+
+* Escorte d'un VIP d'un endroit à un autre
+* Sauvetage d'un compagnon emprisonné
+* Capture d'un ninja déserteur
+* ...
+
+Pour la campagne, on aimerait suivre une trame ressemblant au scénario original : Passer l'examin pour devenir [chûnin](https://naruto.fandom.com/fr/wiki/Ch%C3%BBnin) puis ensuite être confronter à une organisation secrete de type [akatsuki](https://naruto.fandom.com/wiki/Akatsuki) qui essaye de récupéré le chakra des démons ([bijû](https://naruto.fandom.com/fr/wiki/Bij%C3%BB)) scellés dans les réceptacles ([jinchûriki](https://naruto.fandom.com/fr/wiki/Jinch%C3%BBriki)) pour en faire une arme et dominer le monde ...
+
+### PNJ
+
+Construire des PNJ ennemis et combattant dans Naruto risque de prendre du temps car on souhaitera que ceux-ci se battent avec des techniques de justu qui leur sont propres.
+
+Pour les techniques, on pourra s'appuyer sur cette [page de wikipedia](https://fr.wikipedia.org/wiki/Liste_des_techniques_dans_Naruto) ou cette [page du wiki Naruto](https://naruto.fandom.com/fr/wiki/Cat%C3%A9gorie:Techniques). 
+
+Certaines techniques principales et élémentaires communes à tous les ninja, sont pour certaines déjà dans les règles de COFvN. On pourra s'appuyer sur celles-ci pour faire le ninja lambda si par exemple il y a des combats de masse.
+
+>**Note :** On évitera les voies raciales des règles qui sont propres au village de Konoha dont on aimerait que nos héros fassent parti (sauf s'il s'agit d'un déserteur ...)
+
+Pour faire les illustrations de pnj ninja, on a des applications (par ordre de préférence) :
+* [Naruto create a character 4](https://www.newgrounds.com/portal/view/473226) ( par [Knight-Of-Nights](https://knight-of-nights.newgrounds.com) )
+* [Naruto character creator](https://www.deviantart.com/hapuriainen/art/Naruto-character-creator-128745915) ( par [Hapuriainen](https://www.deviantart.com/hapuriainen) )
+* [Naruto Creator. Avatars and Characters](http://elouai.com/naruto/characters.php) ( par [Elouai](http://elouai.com/) )
+* [Naruto nNnja Creator](https://www.newgrounds.com/portal/view/432835) ( par [CringeHarder](https://cringeharder.newgrounds.com/) )
 
 ### Combats
 
-Combat : Préférer les combats avec beaucoup de ninja simple ou peu de ninja (3-4 max) avec des techniques et prévoir une stratégie d'attaque type qui combine ces pouvoirs. Il faut créer des techniques pour chque ninja si ces techniques n'existent pas dans les voies. On peut s'aider des sites suivants qui décrivent précisément les techniques des ninja dans naruto :
-https://fr.wikipedia.org/wiki/Liste_des_techniques_dans_Naruto
-https://naruto.fandom.com/fr/wiki/Cat%C3%A9gorie:Techniques
+Dans naruto, il y a souvent des combats entre des groupes composés chacun de 3 ou 4 ninjas. L'idée est de combiner les jutsus de chacun des personnages pour arriver à vaincre le ou les adversaires. Ces combats sont donc des combats tactiques où on aimerait que la stratégie de l'ennemis soit indiqué dans le scénario, comme cela est fait par exemple, dans le livre d'initiation de COF ou dans la campagne Anathazerïn.     
 
-Emblematique de la stratégie de combat dans naruto : Shikamaru vs temari ep 63-64
-Ino-Shika-Cho combinaison de technique et travail d'équipe
+Comme décrit ci-avant, on aimerait dans la mesure du possible, combattre des ninjas ayant des voies et des justus originaux. Comme pour la tactique et le morale, on aimerai que soit indiqué les caractéristiques et les capacités de chaque ninja. 
+
+Exemple [Zabuza Momochi](https://naruto.fandom.com/fr/wiki/Zabuza_Momochi):
+
+    Zabuza Momochi
+    [NC 4: Créature humanoïde, taille moyenne] 
+    
+    FOR +2 DEX    +2 CON +0
+    INT +1 SAG(J) +3 CHA +0
+    DEF 20 PV 46 Init 18 Chakra 11
+
+    Épée légendaire (Trancheuse de têtes) +9 : 1d10 +2 DM
+    (Régénère 1 point de chakra à son possesseur si l'attaque est réussie)
+
+    Capacités :
+
+        1. Épéiste de la Brume de Kiri : Cette capacité permet au ninja de pouvoir dégainer et ranger son arme avec une action gratuite.
+
+        2. Clonage aqueux (L) : Technique permettant de créer un clone d'eau qui ne peut être contrôlé qu'à une distance courte. Le clone possède les mêmes caractéristiques que l'utilisateur mais seulement la moitié des DMs. Il disparaît s'il est touché ou au bout de [1d4 + Mod SAG] tours. Il ne peut avoir plus d'un clone actif en combat. 
+    
+        3. Camouflage dans la brume (L): L'utilisateur de cette technique créé une brume épaisse qui le rend invisible. Il réapparait le tour suivant, en donnant droit à un bonus de +5 en attaque.
+
+    Tactique : Zabuza essaye toujours d'attaquer le ninja avec le plus de PV. Il crée un clone de lui même pour attaquer les autres ninjas puis utilise systématiquement le camouflage dans la brume tant qu'il lui reste des points de chakra.
+
+    Moral : Zabuza combat jusqu'a la mort
+
+> **Note :** On indique par (J) la caractéristique utilisée pour le mod. JUTSU
+
+Voici, à titre d'exemple, des épisodes de naruto permettant d'appréhender les tactiques de combats et le travail d'équipe :
+* [Naruto - Episode 8 - La promesse du sang](https://www.tf1.fr/tfx/naruto/videos/naruto-episode-8-la-promesse-du-sang-79731029.html)
+* [Naruto - Episode 63 - Disqualifié](https://www.tf1.fr/tfx/naruto/videos/naruto-episode-63-disqualifie-attention-le-grand-tournoi-est-perturbe-81693277.html) et [Naruto - Episode 64 - Un peu de nerf, Shikamaru !](https://www.tf1.fr/tfx/naruto/videos/naruto-episode-64-un-peu-de-nerf-shikamaru-02078978.html)
+* [Naruto - Episode 145 - Ino, Shika, Chô... La Nouvelle Formation !](https://www.tf1.fr/tfx/naruto/videos/naruto-episode-145-ino-shika-cho-la-nouvelle-formation-49637394.html)
+
 
 ### Trésors et Récompenses
 
