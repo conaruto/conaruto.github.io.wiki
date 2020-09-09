@@ -74,15 +74,25 @@ Exemple [Zabuza Momochi](https://naruto.fandom.com/fr/wiki/Zabuza_Momochi):
 
     Capacités :
 
-        1. Épéiste de la Brume de Kiri : Cette capacité permet au ninja de pouvoir dégainer et ranger son arme avec une action gratuite.
+        1. Épéiste de la Brume de Kiri : Cette capacité permet au ninja de pouvoir dégainer et ranger son 
+        arme avec une action gratuite.
 
-        2. Clonage aqueux (L) : Technique permettant de créer un clone d'eau qui ne peut être contrôlé qu'à une distance courte. Le clone possède les mêmes caractéristiques que l'utilisateur mais seulement la moitié des DMs. Il disparaît s'il est touché ou au bout de [1d4 + Mod SAG] tours. Il ne peut avoir plus d'un clone actif en combat. 
+        2. Clonage aqueux (L) : Technique permettant de créer un clone d'eau qui ne peut être contrôlé qu'à une 
+        distance courte. Le clone possède les mêmes caractéristiques que l'utilisateur mais seulement 
+        la moitié des DMs. Il disparaît s'il est touché ou au bout de [1d4 + Mod SAG] tours. Il ne peut avoir
+        plus d'un clone actif en combat. 
     
-        3. Camouflage dans la brume (L): L'utilisateur de cette technique créé une brume épaisse qui le rend invisible. Il réapparait le tour suivant, en donnant droit à un bonus de +5 en attaque.
+        3. Camouflage dans la brume (L): L'utilisateur de cette technique créé une brume épaisse qui le rend
+        invisible. Il réapparait le tour suivant, en donnant droit à un bonus
+        +5 en attaque.
 
-    Tactique : Zabuza essaye toujours d'attaquer le ninja avec le plus de PV. Il crée un clone de lui même pour attaquer les autres ninjas puis utilise systématiquement le camouflage dans la brume tant qu'il lui reste des points de chakra.
+    Tactique : 
+        Zabuza essaye toujours d'attaquer le ninja avec le plus de PV. Il crée un clone de lui même pour 
+        attaquer les autres ninjas puis utilise systématiquement le camouflage dans la brume tant 
+        qu'il lui reste des points de chakra.
 
-    Moral : Zabuza combat jusqu'a la mort
+    Moral : 
+        Zabuza combat jusqu'a la mort
 
 > **Note :** On indique par (J) la caractéristique utilisée pour le mod. JUTSU
 
