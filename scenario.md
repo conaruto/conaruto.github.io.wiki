@@ -62,18 +62,15 @@ Comme décrit ci-avant, on aimerait dans la mesure du possible, combattre des ni
 
 Exemple [Zabuza Momochi](https://naruto.fandom.com/fr/wiki/Zabuza_Momochi):
 
-    Zabuza Momochi
-    [NC 4: Créature humanoïde, taille moyenne] 
-    
-    FOR +2 DEX    +2 CON +0
-    INT +1 SAG(J) +3 CHA +0
-    DEF 20 PV 46 Init 18 Chakra 11
+    Zabuza Momochi [NC 4: Créature humanoïde, taille moyenne] 
+        FOR +2 DEX    +2 CON +0
+        INT +1 SAG(J) +3 CHA +0
+        DEF 20 PV 46 Init 18 Chakra 11
 
-    Épée légendaire (Trancheuse de têtes) +9 : 1d10 +2 DM
-    (Régénère 1 point de chakra à son possesseur si l'attaque est réussie)
+        Épée légendaire (Trancheuse de têtes) +9 : 1d10 +2 DM
+        (Régénère 1 point de chakra à son possesseur si l'attaque est réussie)
 
     Capacités :
-
         1. Épéiste de la Brume de Kiri : Cette capacité permet au ninja de pouvoir dégainer et ranger son 
         arme avec une action gratuite.
 
