@@ -25,6 +25,9 @@ Il existe plusieurs applications pour créer des illustrations de personnages ou
 * [Naruto character creator](https://www.deviantart.com/hapuriainen/art/Naruto-character-creator-128745915) ( par [Hapuriainen](https://www.deviantart.com/hapuriainen) )
 * [Naruto Creator. Avatars and Characters](http://elouai.com/naruto/characters.php) ( par [Elouai](http://elouai.com/) )
 
+Il existe aussi des générateurs de nom sur différentes thèmes de l'univers de Naruto (personnages, clan, dojutsu, jutsu, villes, etc...) :
+* [Fantasy Name Generators](https://www.fantasynamegenerators.com/naruto.php)
+
 ## Conseils et propositions
 
 ### Scénario et campagne
