@@ -30,3 +30,7 @@ Illustrations de personnages :
 * [Naruto create a character 4](https://www.newgrounds.com/portal/view/473226) ( par [Knight-Of-Nights](https://knight-of-nights.newgrounds.com) )
 * [Naruto character creator](https://www.deviantart.com/hapuriainen/art/Naruto-character-creator-128745915) ( par [Hapuriainen](https://www.deviantart.com/hapuriainen) )
 * [Naruto Creator. Avatars and Characters](http://elouai.com/naruto/characters.php) ( par [Elouai](http://elouai.com/) )
+
+Icones :
+* [Game-icons.net](https://game-icons.net/)
+* [SVG repo] (https://www.svgrepo.com/)
