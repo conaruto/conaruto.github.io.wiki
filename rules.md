@@ -68,20 +68,38 @@ Se position sur le sommaire puis avec un clic droit faire "Mettre à jour l'inde
 
   * Techniques principales, voie du taijutsu : 
     * Image : "illustration-voie-du-taijutsu.png"
-    * Taille : 4.10 cm x 10.44 cm
+    * Rogner : 
+      * Gauche : 3.57 cm
+      * Haut : 1.10 cm
+      * Droite : 7.08 cm
+      * Bas : 0.69 cm
+    * Echelle: 53% x 53%
+    * Taille : 3.86 cm x 10.18 cm
     * Position approwimative : à 16.27 cm du bord gauche et à 8.74 cm du haut de la page
     * Wrap options : Parallel, Contour, Allow overlap et Spacing 0.20 cm (toutes les directions)
     * Insérer un saut de colonne avant le premier rang de la voie du ninja médecin si nécessaire
  * Techniques des 5 éléments, voie de la foudre : 
-    * Image : "illustration-voie-de-la-foudre.png"
-    * Taille : 3.71 cm x 7.92 cm
-    * Position approwimative : à 11.25 cm du bord gauche et à 4.37 cm du haut de la page
+    * Image : "illustration-voie-de-la-foudre-ok.png"
+    * Rogner : 
+      * Gauche : 3.10 cm
+      * Haut : 1.74 cm
+      * Droite : 6.31 cm
+      * Bas : 0.59 cm
+    * Echelle: 43% x 43%
+    * Taille : 3.72 cm x 8.15 cm
+    * Position approwimative : à 11.48 cm du bord gauche et à 4.27 cm du haut de la page
     * Wrap options : Parallel, Contour, Allow overlap et Spacing 0.20 cm (toutes les directions)
-* Techniques héréditaires, voie du clan hyûga : 
+* Techniques héréditaires, voie du clan hyûga :
+    * Rogner : 
+      * Gauche : 1.82 cm
+      * Haut : 1.89 cm
+      * Droite : 1.65 cm
+      * Bas : 0.75 cm
+    * Echelle: 80% x 80%
     * Image : "illustration-voie-de-la-foudre.png"
-    * Taille : 10.21 cm x 13.95 cm
+    * Taille : 11.62 cm x 14.83 cm
     * Position approwimative : à 1.01 cm du bord gauche et à 14.38 cm du haut de la page
-    * Wrap options : After, Contour, Allow overlap et Spacing 0.20 cm (toutes les directions)
+    * Wrap options : After, Contour, Allow overlap et Spacing 0.40 cm (toutes les directions)
 
 ## Génération en PDF
 
