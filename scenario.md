@@ -57,6 +57,10 @@ Pour faire les illustrations de PNJ ninja, on a des applications (par ordre de p
 * [Naruto Creator. Avatars and Characters](http://elouai.com/naruto/characters.php) ( par [Elouai](http://elouai.com/) )
 * [Naruto nNnja Creator](https://www.newgrounds.com/portal/view/432835) ( par [CringeHarder](https://cringeharder.newgrounds.com/) )
 
+### Les adversaires
+
+Les ennemis les plus fort dans Naruto, ont des techniques qui doivent être comprises pour pouvoir être contrée. On aimerai que les ennemis des campagnes les plus forts suivent également cette règle. Un exemple concret est celui d'[Hidan](https://naruto.fandom.com/fr/wiki/Hidan) qui une fois qu'il a pris du sang de l'un de ses adversairs trace le symbole de [Jashin](https://naruto.fandom.com/fr/wiki/Jashin#:~:text=Le%20symbole%20de%20Jashin.,envers%20entour%C3%A9%20d'un%20cercle.) sur le sol. Une fois dans ce cercle, toutes les bessures qu'on lui inflige ou qu'il s'inflige sont en réalité faites à l'adversaire dont il a pris le sang. Pour rompre le maléfice, il faut faire sortir Hidan de son cercle.
+
 ### Combats
 
 Dans naruto, il y a souvent des combats entre des groupes composés chacun de 3 ou 4 ninjas. L'idée est de combiner les jutsus de chacun des personnages pour arriver à vaincre le ou les adversaires. Ces combats sont donc des combats tactiques où on aimerait que la stratégie de l'ennemi soit indiquée dans le scénario, comme cela est fait par exemple, dans le livre d'initiation de COF ou dans la campagne Anathazerïn.     
@@ -100,7 +104,6 @@ Voici, à titre d'exemple, des épisodes de naruto permettant d'appréhender les
 * [Naruto - Episode 8 - La promesse du sang](https://www.tf1.fr/tfx/naruto/videos/naruto-episode-8-la-promesse-du-sang-79731029.html)
 * [Naruto - Episode 63 - Disqualifié](https://www.tf1.fr/tfx/naruto/videos/naruto-episode-63-disqualifie-attention-le-grand-tournoi-est-perturbe-81693277.html) et [Naruto - Episode 64 - Un peu de nerf, Shikamaru !](https://www.tf1.fr/tfx/naruto/videos/naruto-episode-64-un-peu-de-nerf-shikamaru-02078978.html)
 * [Naruto - Episode 145 - Ino, Shika, Chô... La Nouvelle Formation !](https://www.tf1.fr/tfx/naruto/videos/naruto-episode-145-ino-shika-cho-la-nouvelle-formation-49637394.html)
-
 
 ### Trésors et Récompenses
 
