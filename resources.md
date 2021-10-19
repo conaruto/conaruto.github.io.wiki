@@ -18,7 +18,7 @@ Fontes utilisées :
 * [Georgia Bold](https://www.onlinewebfonts.com/download/08a3a3f82f0c66432e780f79e74924cd) (Typeface and data copyright 1996 Microsoft Corporation. All Rights Reserved)
 * [FruscianteHand](https://www.onlinewebfonts.com/download/e11a0e91e421b175acca47d7b2d60edc) (J O E B O B graphics 2001 / 2008)
 * [Sage Sans](https://www.wfonts.com/font/sage-sans) (Copyright (c) 2018 sage (laymonage@gmail.com))
-* [Ninja Naruto Font](https://fontmeme.com/fonts/ninja-naruto-font) (Ninja Naruto is designed by sk89q. Derivative typeface © 2004 [The Risen Realm](http://www.therisenrealm.com) and [Keiichi Anime Forever](http://anime.therisenrealm.com). Original type © Kishimoto Masashi, Shueisha, TV Tokyo. All Rights Reserved.)
+* [Ninja Naruto Font](https://www.dafont.com/ninja-naruto.font) (Ninja Naruto is designed by sk89q. Derivative typeface © 2004 [The Risen Realm](http://www.therisenrealm.com) and [Keiichi Anime Forever](http://anime.therisenrealm.com). Original type © Kishimoto Masashi, Shueisha, TV Tokyo. All Rights Reserved.)
 
 Mise en page :
 * [Fan Kit CO: Fantasy](https://www.black-book-editions.fr/news-2147.html) ( par [Black Book Editions](https://www.black-book-editions.fr/) )
