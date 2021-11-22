@@ -42,6 +42,10 @@ python3 gen-conaruto-rules.py
 
 Pour pouvoir effectuer le post traitement, il faut avoir une version de LibreOffice supérieure ou égale à la version 6.4.6.2 (Bug avec les versions inférieure à 6).
 
+### Installation des polices
+
+Avant de faire le post traitement, il faut installer toutes les polices listés ici : https://github.com/conaruto/conaruto.github.io/wiki/resources#images-et-fontes
+
 ### Corrections des accents
 
 La fonte utilisée par Chroniques Oubliées génère des accents majuscules pour les minuscules. Il faut donc faire les remplacements suivants :
@@ -65,41 +69,56 @@ La fonte utilisée par Chroniques Oubliées génère des accents majuscules pour
 Se position sur le sommaire puis avec un clic droit faire "Mettre à jour l'index"
 
 ### Positionner les images 
-
+  * Quincaillerie : 
+    * Image : "baume-de-soin.svg"
+      * Echelle: 50% x 50%
+      * Taille : 6.37 cm x 6.37 cm
+      * Position approwimative : à 10.64 cm du bord gauche et à 6.48 cm du haut de la page
+      * Wrap options : Parallel, Contour, Allow overlap et Spacing 0.20 cm (toutes les directions)
+    * Image : "corde.svg"
+      * Echelle: 52% x 52%
+      * Taille : 7.05 cm x 7.05 cm
+      * Position approwimative : à 3.19 cm du bord gauche et à 21.27 cm du haut de la page
+      * Wrap options : Parallel, Contour, Allow overlap et Spacing 0.20 cm (toutes les directions)
+    * Image : "sacoche.svg"
+      * Echelle: 127% x 127%
+      * Taille : 11.10 cm x 11.49 cm
+      * Position approwimative : à 10.64 cm du bord gauche et à 6.48 cm du haut de la page
   * Techniques principales, voie du taijutsu : 
     * Image : "illustration-voie-du-taijutsu.png"
-    * Rogner : 
-      * Gauche : 3.57 cm
-      * Haut : 1.10 cm
-      * Droite : 7.08 cm
-      * Bas : 0.69 cm
-    * Echelle: 53% x 53%
-    * Taille : 3.86 cm x 10.18 cm
-    * Position approwimative : à 16.27 cm du bord gauche et à 8.74 cm du haut de la page
-    * Wrap options : Parallel, Contour, Allow overlap et Spacing 0.20 cm (toutes les directions)
+      * Rogner : 
+        * Gauche : 3.57 cm
+        * Haut : 1.10 cm
+        * Droite : 7.08 cm
+        * Bas : 0.69 cm
+      * Echelle: 53% x 53%
+      * Taille : 3.86 cm x 10.18 cm
+      * Position approwimative : à 16.27 cm du bord gauche et à 8.74 cm du haut de la page
+      * Wrap options : Parallel, Contour, Allow overlap et Spacing 0.20 cm (toutes les directions)
+    * Insérer un saut de colonne avant le 5ième rang de la voie du taijutsu si nécessaire
     * Insérer un saut de colonne avant le premier rang de la voie du ninja médecin si nécessaire
  * Techniques des 5 éléments, voie de la foudre : 
     * Image : "illustration-voie-de-la-foudre-ok.png"
-    * Rogner : 
-      * Gauche : 3.10 cm
-      * Haut : 1.74 cm
-      * Droite : 6.31 cm
-      * Bas : 0.59 cm
-    * Echelle: 43% x 43%
-    * Taille : 3.72 cm x 8.15 cm
-    * Position approwimative : à 11.48 cm du bord gauche et à 4.27 cm du haut de la page
-    * Wrap options : Parallel, Contour, Allow overlap et Spacing 0.20 cm (toutes les directions)
+      * Rogner : 
+        * Gauche : 3.10 cm
+        * Haut : 1.74 cm
+        * Droite : 6.31 cm
+        * Bas : 0.59 cm
+      * Echelle: 43% x 43%
+      * Taille : 3.72 cm x 8.15 cm
+      * Position approwimative : à 11.48 cm du bord gauche et à 4.27 cm du haut de la page
+      * Wrap options : Parallel, Contour, Allow overlap et Spacing 0.20 cm (toutes les directions)
 * Techniques héréditaires, voie du clan hyûga :
-    * Rogner : 
-      * Gauche : 1.82 cm
-      * Haut : 1.89 cm
-      * Droite : 1.65 cm
-      * Bas : 0.75 cm
-    * Echelle: 80% x 80%
     * Image : "illustration-voie-de-la-foudre.png"
-    * Taille : 11.62 cm x 14.83 cm
-    * Position approwimative : à 1.01 cm du bord gauche et à 14.38 cm du haut de la page
-    * Wrap options : After, Contour, Allow overlap et Spacing 0.40 cm (toutes les directions)
+      * Rogner : 
+        * Gauche : 1.82 cm
+        * Haut : 1.89 cm
+        * Droite : 1.65 cm
+        * Bas : 0.75 cm
+      * Echelle: 80% x 80%
+      * Taille : 11.62 cm x 14.83 cm
+      * Position approwimative : à 3.44 cm du bord gauche et à 14.17 cm du haut de la page
+      * Wrap options : After, Contour, Allow overlap et Spacing 0.20 cm (toutes les directions)
 
 ## Génération en PDF
 
