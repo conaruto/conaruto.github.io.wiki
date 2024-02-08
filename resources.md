@@ -31,6 +31,16 @@ Illustrations de personnages :
 * [Naruto character creator](https://www.deviantart.com/hapuriainen/art/Naruto-character-creator-128745915) ( par [Hapuriainen](https://www.deviantart.com/hapuriainen) )
 * [Naruto Creator. Avatars and Characters](http://elouai.com/naruto/characters.php) ( par [Elouai](http://elouai.com/) )
 
+Illustrations utilisées pour le scénario d'initiation :
+* Crocs traqueurs 
+  * Urushi, Ūhei : [elninja75](https://www.deviantart.com/elninja75)
+  * Akino [Krizart-DA](https://www.deviantart.com/krizart-da)
+  * Pakkun : [Maxiuchiha22](deviantart.com/maxiuchiha22)
+  
+Générateur d'illustration :
+* "[Designer](https://www.bing.com/images/create)" (Microsoft)
+
 Icones :
 * [Game-icons.net](https://game-icons.net/)
 * [SVG repo] (https://www.svgrepo.com/)
+
